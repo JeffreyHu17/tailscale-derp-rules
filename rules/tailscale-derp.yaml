@@ -1,6 +1,6 @@
 # Tailscale DERP DIRECT rules for Clash/Mihomo rule-provider
 # Source: https://login.tailscale.com/derpmap/default
-# Updated: 2026-12-30T01:18:09+00:00
+# Updated: 2026-12-31T00:59:43+00:00
 # Count: 279
 payload:
   - 'DOMAIN,derp1f.tailscale.com,DIRECT'
